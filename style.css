@@ -1,0 +1,23 @@
+body {
+  background: #f4f6f9;
+}
+
+.auth-card {
+  max-width: 480px;
+  margin: auto;
+  margin-top: 80px;
+  padding: 25px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.error-text { color: red; font-size: 14px; }
+.success-text { color: green; font-size: 14px; }
+
+@media (prefers-color-scheme: dark) {
+  body { background: #121212; color: white; }
+  .auth-card { background: #1e1e1e; }
+}
+
+ 
